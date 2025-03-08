@@ -22,4 +22,3 @@ npm install
 npm run dev
 ```
 
-For environment configuration, check **[Environment Setup](./Environment-Setup.md)**.
